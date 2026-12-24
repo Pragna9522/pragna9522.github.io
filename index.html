@@ -3,7 +3,7 @@
 <title>Pragna Ale</title>
 <meta name="claude:search" content="Artist portfolio website in cream and orchid pink with ink black accents, showing the artist's devotional paintings, portraits, ink drawings and nature pieces. Her paintings flow through her name, a line drawing blooms into colour, gallery frames tilt toward the cursor, and visitors save favourite works, pick an occasion and send a detailed art request by WhatsApp.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,700;0,800;1,800&family=Instrument+Sans:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,700;0,800;1,800&family=Instrument+Sans:wght@400;500;600&family=Mrs+Saint+Delafield&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@1,400&display=swap">
 <style>
 /* Cream and orchid pink carry every section; ink black is the bold third colour, used where a section needs weight. */
 :root{color-scheme:light;--white:#f4efe7;--petal:#ece6dc;--blush:#f6cdea;--wine:#050505;--rasp:#e65bc4;--rose:#b02e92;--g:max(5vw,18px);--d:"Inter Tight","Helvetica Neue",Arial,sans-serif}
@@ -22,53 +22,60 @@ button,.btn{font:600 16px/1.2 "Instrument Sans",system-ui,sans-serif;cursor:poin
 </style></head><body>
 <script>try{document.documentElement.classList.add('pre');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro',sessionStorage.getItem('pa-intro')?'quick':'full')}catch(e){document.documentElement.classList.add('intro','full')}</script>
 <style>
-/* Opening: a welcome on ink, her name written by hand, then an orchid ring opens onto the page. */
-@property --r{syntax:'<length>';inherits:false;initial-value:0px}
+/* Opening: a quiet welcome on ink that dissolves, like wet colour, into the page. */
 #intro{display:none}
-.intro #intro{display:grid;place-items:center;position:fixed;inset:0;z-index:100;background:#050505;color:var(--white);overflow:hidden;--r:0px;cursor:pointer}
 .intro{overflow:hidden}
-#intro .iw{position:relative;text-align:center;display:grid;justify-items:center;transition:opacity .45s,transform .7s cubic-bezier(.5,0,.2,1)}
-#intro .hi{font:500 clamp(14px,1.3vw,18px)/1 "Instrument Sans",sans-serif;letter-spacing:.02em;color:#f4efe7b3;opacity:0;transform:translateY(10px);animation:iup .8s cubic-bezier(.2,.8,.2,1) .15s forwards}
-#intro .sigw{position:relative;margin:.35em 0 .02em;padding:0 .25em}
-#intro .sg{display:block;font:400 clamp(96px,15vw,230px)/1.15 "Mrs Saint Delafield",cursive;color:var(--white);clip-path:inset(-20% 100% -20% 0);animation:write 1.7s cubic-bezier(.55,.1,.35,1) .55s forwards;text-shadow:0 0 40px #e65bc455}
-#intro .nib{position:absolute;top:52%;left:.25em;width:12px;height:12px;margin:-6px;border-radius:50%;background:var(--rasp);box-shadow:0 0 0 6px #e65bc433,0 0 30px 8px #e65bc488;opacity:0;animation:nib 1.7s cubic-bezier(.55,.1,.35,1) .55s forwards}
-#intro .ln{width:min(46vw,420px);height:2px;background:linear-gradient(90deg,transparent,var(--rasp) 20%,var(--rasp) 80%,transparent);transform:scaleX(0);animation:ln .9s cubic-bezier(.6,0,.2,1) 1.9s forwards}
-#intro .tag{margin-top:18px;font:800 clamp(15px,1.4vw,19px)/1.2 var(--d);letter-spacing:-.01em;opacity:0;animation:iup .8s ease 2.25s forwards}
-#intro .tag em{font-style:normal;color:var(--rasp)}
-#intro .tiles img{position:absolute;width:clamp(78px,8.4vw,124px);aspect-ratio:3/4;object-fit:cover;border:5px solid #f4efe7;border-radius:3px;box-shadow:0 20px 40px #0009;opacity:0;left:var(--x);top:var(--y);transform:rotate(var(--rt)) translateY(30px) scale(.9);animation:tin 1.3s cubic-bezier(.2,.8,.2,1) var(--d) forwards,tfl 7s ease-in-out calc(var(--d) + 1.3s) infinite alternate}
-@keyframes tin{to{opacity:.55;transform:rotate(var(--rt)) translateY(0) scale(1)}}
-@keyframes tfl{from{opacity:.55;transform:rotate(var(--rt))}to{opacity:.55;transform:rotate(calc(var(--rt) * -.4)) translateY(-14px)}}
-#intro .drops i{position:absolute;bottom:-20px;left:var(--x);width:var(--s);height:var(--s);border-radius:50% 50% 50% 0;background:var(--rasp);opacity:0;animation:rise var(--t) linear var(--d) infinite}
-#intro .glow{position:absolute;inset:0;margin:auto;width:min(90vw,90svh);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e65bc430,#b02e9214 45%,transparent 70%);animation:gpulse 3s ease-in-out infinite alternate}
-@keyframes gpulse{to{transform:scale(1.15)}}
-#intro .skip{position:absolute;right:var(--g);bottom:clamp(18px,4svh,36px);border:0;background:none;color:#f4efe799;font:600 14px "Instrument Sans",sans-serif;min-height:44px;padding:0 6px;text-decoration:underline;text-underline-offset:4px;opacity:0;animation:iup .5s ease .9s forwards}
+.intro #intro{display:grid;place-items:center;position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse 70% 60% at 50% 48%,#1c0b18,#050505 70%);color:var(--white);overflow:hidden;cursor:pointer;transition:opacity 1.5s cubic-bezier(.45,0,.2,1),filter 1.5s ease,visibility 0s 1.5s}
+#intro .iw{position:relative;text-align:center;display:grid;justify-items:center;padding:0 20px}
+#intro .hi{font:italic 400 clamp(23px,2.3vw,34px)/1.2 "Cormorant Garamond",Georgia,serif;letter-spacing:.04em;color:#f4efe7e0;display:flex;gap:.32em;flex-wrap:wrap;justify-content:center}
+#intro .hi span{opacity:0;filter:blur(10px);letter-spacing:.25em}
+#intro .sg{display:block;margin:.02em 0 .06em;padding:0 .3em;font:400 clamp(92px,13.5vw,210px)/1.25 "Pinyon Script","Mrs Saint Delafield",cursive;background:linear-gradient(100deg,#f4efe7 30%,#f6cdea 62%,#e65bc4 96%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px #e65bc440) blur(14px);opacity:0;-webkit-mask:linear-gradient(90deg,#000 40%,transparent 60%) 100% 0/250% 100% no-repeat;mask:linear-gradient(90deg,#000 40%,transparent 60%) 100% 0/250% 100% no-repeat}
+#intro .ln{width:min(40vw,360px);height:1px;background:linear-gradient(90deg,transparent,#e65bc4,transparent);opacity:0;transform:scaleX(.2)}
+#intro .tag{margin-top:16px;font:italic 400 clamp(21px,1.9vw,28px)/1.3 "Cormorant Garamond",Georgia,serif;letter-spacing:.03em;color:#f4efe7;opacity:0;filter:blur(8px)}
+#intro .tag em{color:var(--rasp)}
+#intro .tiles img{position:absolute;width:clamp(76px,8vw,118px);aspect-ratio:3/4;object-fit:cover;border:5px solid #f4efe7;border-radius:2px;box-shadow:0 22px 44px #000a;left:var(--x);top:var(--y);opacity:0;filter:blur(16px);transform:rotate(var(--rt)) scale(.94)}
+#intro .glow{position:absolute;inset:0;margin:auto;width:min(90vw,90svh);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e65bc42e,#b02e9212 45%,transparent 70%);animation:gpulse 4s ease-in-out infinite alternate;transition:transform 1.8s cubic-bezier(.3,0,.2,1),opacity 1.8s}
+@keyframes gpulse{to{transform:scale(1.12)}}
+#intro .drops i{position:absolute;bottom:-20px;left:var(--x);width:var(--s);height:var(--s);border-radius:50% 50% 50% 0;background:var(--rasp);opacity:0;animation:rise var(--t) linear var(--d) infinite;filter:blur(.5px)}
+#intro .skip{position:absolute;right:var(--g);bottom:clamp(18px,4svh,36px);border:0;background:none;color:#f4efe788;font:italic 400 17px "Cormorant Garamond",Georgia,serif;letter-spacing:.04em;min-height:44px;padding:0 6px;opacity:0;transition:color .3s,opacity .8s 1s}
 #intro .skip:hover{color:var(--rasp)}
-@keyframes iup{to{opacity:1;transform:none}}
-@keyframes write{to{clip-path:inset(-20% -5% -20% 0)}}
-@keyframes nib{0%{left:.25em;opacity:0}8%{opacity:1}88%{opacity:1}100%{left:calc(100% - .2em);opacity:0}}
-@keyframes ln{to{transform:scaleX(1)}}
-/* the reveal: a hole opens from the centre, rimmed with orchid paint */
-#intro.out{-webkit-mask:radial-gradient(circle at 50% 50%,transparent var(--r),#000 calc(var(--r) + 1px));mask:radial-gradient(circle at 50% 50%,transparent var(--r),#000 calc(var(--r) + 1px));background:radial-gradient(circle at 50% 50%,var(--rasp) calc(var(--r) + 1px),var(--rasp) calc(var(--r) + 2.2vmax),var(--rose) calc(var(--r) + 3vmax),#050505 calc(var(--r) + 5vmax));animation:iris 1.6s cubic-bezier(.6,0,.3,1) forwards;pointer-events:none}
-#intro.out .iw{opacity:0;transform:scale(.94)}
-#intro.out .tiles,#intro.out .drops,#intro.out .skip{opacity:0;transition:opacity .35s}
-@keyframes iris{to{--r:150vmax}}
+/* everything dissolves in once the fonts are ready */
+.go #intro .hi span{animation:dis 1.4s cubic-bezier(.2,.7,.2,1) calc(.15s + var(--i) * .12s) forwards}
+.go #intro .sg{animation:dsg 2.2s cubic-bezier(.35,.1,.25,1) .75s forwards}
+.go #intro .ln{animation:dln 1.4s cubic-bezier(.3,0,.2,1) 2.1s forwards}
+.go #intro .tag{animation:dis2 1.4s ease 2.35s forwards}
+.go #intro .tiles img{animation:dti 1.8s cubic-bezier(.2,.7,.2,1) var(--d) forwards,tfl 8s ease-in-out calc(var(--d) + 1.8s) infinite alternate}
+.go #intro .skip{opacity:1}
+@keyframes dis{to{opacity:1;filter:blur(0);letter-spacing:.04em}}
+@keyframes dis2{to{opacity:1;filter:blur(0)}}
+@keyframes dsg{0%{opacity:0;filter:drop-shadow(0 0 28px #e65bc440) blur(14px);-webkit-mask-position:100% 0;mask-position:100% 0}35%{opacity:1}100%{opacity:1;filter:drop-shadow(0 0 28px #e65bc440) blur(0);-webkit-mask-position:0 0;mask-position:0 0}}
+@keyframes dln{to{opacity:1;transform:none}}
+@keyframes dti{to{opacity:.5;filter:blur(0);transform:rotate(var(--rt)) scale(1)}}
+@keyframes tfl{from{opacity:.5;filter:blur(0);transform:rotate(var(--rt))}to{opacity:.5;filter:blur(0);transform:rotate(calc(var(--rt) * -.4)) translateY(-14px)}}
+/* the dissolve out: words soften and lift, the ink thins away, the page comes into focus */
+#intro .tiles,#intro .drops{position:absolute;inset:0;pointer-events:none}
+#intro .iw,#intro .tiles,#intro .drops{transition:opacity 1s ease,filter 1.1s ease,transform 1.3s ease}
+#intro.out .iw,#intro.out .tiles,#intro.out .drops,#intro.out .skip{opacity:0;filter:blur(16px)}
+#intro.out .iw{transform:translateY(-12px) scale(1.04)}#intro.out .tiles{transform:scale(1.06)}
+#intro.out .glow{transform:scale(2.2);opacity:0}
+#intro.out.thin{opacity:0;visibility:hidden;pointer-events:none}
 .quick #intro .iw,.quick #intro .tiles,.quick #intro .skip{display:none}
-@media(max-aspect-ratio:1/1){#intro .tiles img:nth-child(3),#intro .tiles img:nth-child(4){display:none}#intro .tiles img:nth-child(5){--x:6%!important;--y:80%!important}#intro .tiles img:nth-child(6){--x:70%!important;--y:82%!important}#intro .sg{font-size:min(30vw,150px)}}
-/* the opening page settles in after the reveal */
-.nm,.hero nav,.base>*,.muse,.glows{transition:opacity .9s ease,transform 1.1s cubic-bezier(.2,.8,.2,1),filter 1.4s ease}
-.hero nav{transition-delay:.55s}.base>:first-child{transition-delay:.35s}.base>:last-child{transition-delay:.6s}.muse{transition-delay:.2s}
-.pre .nm{opacity:0;transform:translateY(.18em) scale(.97)}
-.pre .hero nav{opacity:0;transform:translateY(-14px)}
-.pre .base>*{opacity:0;transform:translateY(22px)}
-.pre .muse{opacity:0;filter:blur(14px)}
+@media(max-aspect-ratio:1/1){#intro .tiles img:nth-child(3),#intro .tiles img:nth-child(4){display:none}#intro .tiles img:nth-child(5){--x:6%!important;--y:80%!important}#intro .tiles img:nth-child(6){--x:70%!important;--y:82%!important}#intro .sg{font-size:min(25vw,130px)}}
+/* the opening page focuses in under the dissolve */
+.nm,.hero nav,.base>*,.muse,.glows{transition:opacity 1.3s ease,transform 1.6s cubic-bezier(.2,.7,.2,1),filter 1.6s ease}
+.hero nav{transition-delay:.5s}.base>:first-child{transition-delay:.35s}.base>:last-child{transition-delay:.6s}.muse{transition-delay:.25s}
+.pre .nm{opacity:0;filter:blur(20px);transform:scale(1.04)}
+.pre .hero nav{opacity:0;filter:blur(8px)}
+.pre .base>*{opacity:0;filter:blur(10px)}
+.pre .muse{opacity:0;filter:blur(18px)}
 .pre .glows{opacity:0}
 .pre .ale i{animation:none;opacity:0}
 </style>
 <div id="intro" aria-hidden="true">
   <div class="glow"></div>
-  <div class="drops"><i style="--x:12%;--s:9px;--d:.2s;--t:7s"></i><i style="--x:28%;--s:5px;--d:1.1s;--t:9s"></i><i style="--x:47%;--s:12px;--d:.6s;--t:8s"></i><i style="--x:63%;--s:6px;--d:1.6s;--t:10s"></i><i style="--x:79%;--s:10px;--d:.3s;--t:7.5s"></i><i style="--x:91%;--s:5px;--d:1.3s;--t:9s"></i></div>
-  <div class="tiles"><img src="works/art/thumb/05.jpg" alt="" style="--x:8%;--y:14%;--rt:-8deg;--d:.35s"><img src="works/art/thumb/25.jpg" alt="" style="--x:80%;--y:10%;--rt:7deg;--d:.6s"><img src="works/art/thumb/04.jpg" alt="" style="--x:6%;--y:62%;--rt:6deg;--d:.85s"><img src="works/art/thumb/11.jpg" alt="" style="--x:84%;--y:60%;--rt:-6deg;--d:1.05s"><img src="works/art/thumb/21.jpg" alt="" style="--x:24%;--y:78%;--rt:-4deg;--d:1.3s"><img src="works/art/thumb/19.jpg" alt="" style="--x:66%;--y:80%;--rt:5deg;--d:1.5s"></div>
-  <div class="iw"><p class="hi">Welcome to the studio of</p><div class="sigw"><span class="sg">Pragna</span><i class="nib"></i></div><div class="ln"></div><p class="tag">Original artwork, <em>made by hand</em></p></div>
+  <div class="drops"><i style="--x:12%;--s:9px;--d:.2s;--t:8s"></i><i style="--x:28%;--s:5px;--d:1.1s;--t:10s"></i><i style="--x:47%;--s:11px;--d:.6s;--t:9s"></i><i style="--x:63%;--s:6px;--d:1.6s;--t:11s"></i><i style="--x:79%;--s:9px;--d:.3s;--t:8.5s"></i><i style="--x:91%;--s:5px;--d:1.3s;--t:10s"></i></div>
+  <div class="tiles"><img src="works/art/thumb/05.jpg" alt="" style="--x:8%;--y:14%;--rt:-8deg;--d:.4s"><img src="works/art/thumb/25.jpg" alt="" style="--x:80%;--y:10%;--rt:7deg;--d:.7s"><img src="works/art/thumb/04.jpg" alt="" style="--x:6%;--y:62%;--rt:6deg;--d:1s"><img src="works/art/thumb/11.jpg" alt="" style="--x:84%;--y:60%;--rt:-6deg;--d:1.25s"><img src="works/art/thumb/21.jpg" alt="" style="--x:24%;--y:78%;--rt:-4deg;--d:1.5s"><img src="works/art/thumb/19.jpg" alt="" style="--x:66%;--y:80%;--rt:5deg;--d:1.75s"></div>
+  <div class="iw"><p class="hi"><span style="--i:0">Welcome</span><span style="--i:1">to</span><span style="--i:2">the</span><span style="--i:3">studio</span><span style="--i:4">of</span></p><span class="sg">Pragna</span><div class="ln"></div><p class="tag">Original artwork, <em>made by hand</em></p></div>
   <button class="skip" type="button" tabindex="-1">Skip</button>
 </div>
 <script>
@@ -77,14 +84,16 @@ const settle=()=>H.classList.remove('pre');
 if(!H.classList.contains('intro')){settle();return}
 let done=false,t=[];
 const open=()=>{if(done)return;done=true;t.forEach(clearTimeout);try{sessionStorage.setItem('pa-intro','1')}catch(e){}
-  I.classList.add('out');setTimeout(()=>{settle();H.classList.remove('intro','full','quick')},420);setTimeout(()=>I.remove(),1750)};
-const quick=H.classList.contains('quick')||!!location.hash;
-if(quick){H.classList.add('quick');requestAnimationFrame(()=>setTimeout(open,250));return}
-const go=()=>{t.push(setTimeout(open,3650))};
-// start once the script font is ready so the name writes in her hand, not a fallback
-Promise.race([document.fonts?document.fonts.load('400 120px "Mrs Saint Delafield"'):0,new Promise(r=>setTimeout(r,1200))]).then(go,go);
+  I.classList.add('out');const q=H.classList.contains('quick');
+  setTimeout(()=>{I.classList.add('thin');settle()},q?60:650);
+  setTimeout(()=>{H.classList.remove('intro','full','quick','go');I.remove()},q?1700:2300)};
+if(H.classList.contains('quick')||location.hash){H.classList.add('quick');requestAnimationFrame(()=>setTimeout(open,200));return}
+const go=()=>{if(H.classList.contains('go'))return;H.classList.add('go');t.push(setTimeout(open,4300))};
+// begin once the welcome fonts are ready, so letters dissolve in their real shapes
+const f=document.fonts?Promise.all(['400 120px "Pinyon Script"','italic 400 20px "Cormorant Garamond"'].map(x=>document.fonts.load(x))):0;
+Promise.race([f,new Promise(r=>setTimeout(r,1400))]).then(go,go);
 I.addEventListener('click',open);addEventListener('keydown',open,{once:true});addEventListener('wheel',open,{once:true,passive:true});addEventListener('touchmove',open,{once:true,passive:true});
-t.push(setTimeout(open,7000));})();
+t.push(setTimeout(open,8000));})();
 </script>
 
 <style>
